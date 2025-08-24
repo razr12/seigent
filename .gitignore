@@ -2,11 +2,20 @@
 
 # dependencies
 /node_modules
+/server/node_modules
 /.pnp
 .pnp.js
 
 # testing
 /coverage
+**/*.test.js
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.js
+**/*.spec.ts
+**/*.spec.tsx
+tests/
+test/
 
 # production
 /build
@@ -18,8 +27,31 @@
 .env.development.local
 .env.test.local
 .env.production.local
-desc.md
+server/.env
+server/.env.local
+server/.env.development.local
+server/.env.test.local
+server/.env.production.local
 
+# backup files
+**/*.backup
+**/*.backup*
+
+# archives
+*.tar.gz
+*.zip
+*.rar
+
+# logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
