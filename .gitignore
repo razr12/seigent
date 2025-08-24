@@ -1,27 +1,8 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Dependencies
+node_modules/
+server/node_modules/
 
-# dependencies
-/node_modules
-/server/node_modules
-/.pnp
-.pnp.js
-
-# testing
-/coverage
-**/*.test.js
-**/*.test.ts
-**/*.test.tsx
-**/*.spec.js
-**/*.spec.ts
-**/*.spec.tsx
-tests/
-test/
-
-# production
-/build
-
-# misc
-.DS_Store
+# Environment variables
 .env
 .env.local
 .env.development.local
@@ -33,25 +14,65 @@ server/.env.development.local
 server/.env.test.local
 server/.env.production.local
 
-# backup files
-**/*.backup
-**/*.backup*
+# Backup files
+*backup*
+*.backup
 
-# archives
+# Test files
+**/tests/
+**/*.test.*
+**/*.spec.*
+
+# Archives
 *.tar.gz
-*.zip
-*.rar
+*.tar
 
-# logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Build files
+build/
+dist/
 
-# IDE
+# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# OS files
+.DS_Store
 Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
