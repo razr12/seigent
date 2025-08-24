@@ -1,0 +1,23 @@
+{
+  "name": "hive-chat-server",
+  "private": true,
+  "type": "commonjs",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon --watch index.js --watch .env --ext js,env index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2",
+    "https-proxy-agent": "^7.0.2",
+    "socks-proxy-agent": "^8.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
+

@@ -1,0 +1,79 @@
+.chat-input {
+  background: #18181c;
+  /* border-top: 1px solid #23232a; */
+  padding: 16px 18px;
+}
+
+.input-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+}
+
+.message-input {
+  flex: 1;
+  background: #23232a;
+  color: #f3f3f7;
+  border: 1.5px solid #23232a;
+  border-radius: 18px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  line-height: 1.4;
+  resize: none;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+  min-height: 44px;
+  max-height: 120px;
+}
+
+.message-input:focus {
+  border-color: #6f47ff;
+  box-shadow: 0 0 0 2px #6f47ff44;
+}
+
+.message-input:disabled {
+  background-color: #23232a;
+  color: #55556a;
+  cursor: not-allowed;
+}
+
+.message-input::placeholder {
+  color: #55556a;
+}
+
+.send-button {
+  background: #6f47ff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px 0 #6f47ff44;
+  flex-shrink: 0;
+}
+
+.send-button:hover:not(:disabled) {
+  box-shadow: 0 0 0 4px #6f47ff44;
+  transform: scale(1.07);
+}
+
+.send-button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+.send-button:disabled {
+  background: #23232a;
+  color: #55556a;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.send-button:disabled svg {
+  opacity: 0.5;
+} 
